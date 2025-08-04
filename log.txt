@@ -1,0 +1,97 @@
+Shop
+Phone number must be 10 digits
+Register success
+Membership
+Home
+About
+Change Language
+Cart
+Profile
+Change Password
+My Order
+Logout
+Are you sure?
+Cancel
+Product
+Product add to cart successfully
+No.
+Discount
+Action
+Request
+Membership History
+Start Date
+End Date
+Status
+Membership request still pending
+Please wait for approval
+You want to purchase this membership?
+Yes
+Success
+Error
+Invalid user or not a customer
+Login
+Active
+Membership request sent
+Pending Approval
+Login / Register
+Email
+Enter email
+Password
+Enter password
+Don't have an account? Register here
+Quantity
+Price
+Total
+Product remove from cart successfully
+Checkout
+Total After Discount
+Payment Details
+Payment Method
+Select Payment Method
+Bank Transfer
+Cash on Delivery
+Service Method
+Select Service Method
+Delivery
+Pickup
+Your account holder name
+Example: Muhd Aiman Bin Mohd Nizam
+Payment Date
+Payment Time
+Payment Amount
+Payment Receit
+Payment Note
+Please have exact change ready for the amount indicated in your order.
+Place Order
+Order placed successfully
+Order Status
+Payment Status
+Order Date
+Pending
+You have no items in your cart
+Completed
+Paid
+Order Detail
+You already have membership
+Inactive
+Register
+Name
+Enter name
+Phone Number
+Enter phone number
+Address
+Enter address
+City
+Enter city
+State
+Select state
+Postcode
+Enter postcode
+Confirm Password
+Enter confirm password
+Already have an account? Login here
+Password must contain at least 1 special character
+Quantity updated successfully
+Start-End Date
+N/A
+Please transfer the total amount to the bank account above. Your order will be processed once payment is received.

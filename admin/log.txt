@@ -1,0 +1,143 @@
+Settings
+Setting
+Shop Information
+Site Name
+Site Email
+Site Phone
+Site Whatsapp
+Site Facebook
+Site Instagram
+Site Address 1
+Site Address 2
+Site Address Postcode
+Site Address City
+Site Address State
+Select State
+Change Language
+My Profile
+Change Password
+Logout
+Dashboard
+Customer
+Customer Registration
+Customer List
+Admin List
+Order
+Order List
+Category
+Category Registration
+Category List
+Product Registration
+Product List
+Send Email
+Report
+Product
+Total Sales
+Are you sure?
+You want to logout?
+Cancel
+Print
+Month
+Total New Customer
+Total Order
+Total Sales (RM)
+Subject
+Enter email body
+Attachment
+Name
+Email
+Phone
+Add Order
+No.
+Payment Method
+Service Method
+Total
+Status Order
+Status Payment
+Date
+Action
+All
+Previous
+Next
+Search
+No data available in table
+Showing
+to
+of
+entries
+filtered from
+total entries
+Phone Number
+Address
+City
+Postcode
+State
+Choose...
+Submit
+Reset
+You are not allowed to access this page
+Category Add
+Category Name
+Enter category name
+Status
+Active
+Inactive
+Add Category
+Product Name
+Unit Price (RM)
+Select Category
+Select Status
+Product Description
+Product Image
+Back
+Membership
+Membership Registration
+Membership List
+Profile
+Personal Information
+Update
+Phone is required
+Profile Updated Successfully
+You want to delete this data?
+Delete
+Deleted!
+Your data has been deleted.
+Failed!
+You wont be able to revert this!
+Yes, delete it!
+No, cancel!
+Status Membership
+Add Product
+Quantity
+Product Stock
+units
+Add Stock
+Remove Stock
+Batch ID
+Description
+Product updated successfully
+Product added successfully
+Lifetime
+Pending Approval
+Approve
+Membership has been canceled
+Membership has been approved
+No payment receipt
+Discount
+Grand Total
+//cdn.datatables.net/plug-ins/1.10.24/i18n/English.json
+List of Membership
+Cash on Delivery
+Pickup
+Completed
+Paid
+Order Detail
+Customer Detail
+Save
+-- Select Order Status --
+Pending
+Processing
+Cancelled
+-- Select Payment Status --
+Product Price
+Subtotal
